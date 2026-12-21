@@ -1,41 +1,41 @@
-<div align="center">
+<p align="center">
+  <img src="./banner.png" alt="banner" width="100%" />
+</p>
 
-<!-- Animated wave banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20there%20%F0%9F%91%8B&fontSize=60&animation=fadeIn" width="100%" alt="Welcome banner" />
+<h1 align="center"><b>JAPJOT KAUR</b></h1>
 
-<!-- Typing animation: change the text after "lines=" (use + for spaces, ; for a new line) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&center=true&vCenter=true&width=600&lines=Welcome+to+my+profile;I+am+an+engineering+student;Always+learning+something+new" alt="Typing animation" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=15&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=460&lines=C%2B%2B+%2F%2F+REACT+%2F%2F+TYPESCRIPT;BUILDING+SYSTEMS+THAT+ACTUALLY+WORK" alt="Typing SVG" />
+</p>
 
-</div>
+---
 
-## 🚀 About Me
-
+### **About Me**
 - Hi! I am Japjot Kaur✨
-- 🎓 Engineering student at Thapar Institute of engineering and technology 
+- 🎓 Engineering student at Thapar Institute of engineering and technology
 - 🌱 Currently learning: Git and GitHub
 - 💬 Ask me about: my college projects
 - ⚡ Fun fact: this is my first animated README
 
-## 🛠️ Tools
+### **TECH**
+<p align="left">
+  <img src="https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+</p>
 
-<div align="center">
+### **CONNECT**
+<p align="left">
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-<!-- Add or remove names after "i=", for example: python,c,cpp,html,css,autocad -->
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="My tools" />
+---
 
-</div>
-
-## 📊 My GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=pixel-spark13&theme=tokyonight" alt="GitHub streak" />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=pixel-spark13&label=Profile+views&color=blueviolet" alt="Profile views" />
-
-</div>
-
-<!-- Closing wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="Footer wave" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pixel-spark13&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" height="150" />
+</p>
