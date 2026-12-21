@@ -24,7 +24,6 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ### 🔗 Connect With Me
-### 🔗 Connect With Me
 <a href="https://www.linkedin.com/in/japjot-kaur-486533419" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
